@@ -87,7 +87,7 @@ h2 {
   border-bottom: 1px solid var(--line);
 }
 section h2 + * { margin-top: 0; }
-#experience { margin-top: 32px; }
+
 
 /* ---------- Hero ---------- */
 .hero { display: grid; grid-template-columns: 168px 1fr; gap: 36px; align-items: start; padding-top: 48px; }
@@ -179,3 +179,8 @@ td:last-child, th:last-child { text-align: right; }
   .skills dd { margin-bottom: 8px; }
   .awards li { flex-direction: column; gap: 0; }
 }
+
+/* ---------- Bullets & sub-headings inside sections ---------- */
+.bullets { margin: 4px 0 0; padding-left: 1.2em; font-size: 0.95rem; }
+.bullets li { margin-bottom: 4px; }
+section h2:not(:first-child) { margin-top: 32px; }
